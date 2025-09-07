@@ -1,0 +1,25 @@
+src/
+└── main/
+    ├── java/
+    │   └── com.afroz.urlshortener/
+    │       ├── controller/
+    │       │   ├── UrlShortenerController.java
+    │       │   └── AnalyticsController.java
+    │       ├── service/
+    │       │   ├── UrlShorteningService.java
+    │       │   ├── RedirectService.java
+    │       │   └── AnalyticsService.java
+    │       ├── repository/
+    │       │   └── UrlMappingRepository.java
+    │       ├── model/
+    │       │   ├── UrlMapping.java
+    │       │   └── AnalyticsRecord.java
+    │       ├── config/
+    │       │   ├── RedisConfig.java
+    │       │   └── CacheConfig.java
+    │       ├── util/
+    │       │   └── Base62Encoder.java
+    │       └── UrlShortenerApplication.java
+    └── resources/
+        ├── application.properties
+        └── static/
